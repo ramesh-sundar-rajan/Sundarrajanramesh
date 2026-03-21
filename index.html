@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sundar Rajan | Premium Marketing Portfolio</title>
+<title>Sundar Rajan | Growth Marketing Portfolio</title>
 <link rel="icon" href="logo.png">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
@@ -11,7 +11,7 @@
 :root{--bg:#0b0f19;--text:#ffffff;--card:#111827;--accent:#38bdf8}
 .light{--bg:#f5f5f5;--text:#111;--card:#ffffff;--accent:#2563eb}
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--text);transition:0.3s}
+body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--text);transition:0.3s;line-height:1.7}
 
 body::before{content:"";position:fixed;top:0;left:0;width:100%;height:100%;background:
 radial-gradient(circle at 20% 30%, rgba(56,189,248,0.15), transparent 40%),
@@ -36,7 +36,7 @@ nav a:hover{color:var(--accent)}
 
 .section{padding:100px 20px;max-width:1100px;margin:auto}
 .section h2{text-align:center;margin-bottom:20px}
-.section p{text-align:center;margin-bottom:15px;color:#94a3b8}
+.section p{text-align:center;margin-bottom:20px;color:#94a3b8;line-height:1.7}
 
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
 .card{background:var(--card);padding:20px;border-radius:15px}
@@ -72,6 +72,16 @@ nav.active .menu{display:flex}
 .stats{flex-direction:column}
 .btn{width:100%}
 }
+
+
+/* ACCORDION */
+.accordion-item{margin-bottom:15px;border-radius:10px;overflow:hidden;background:var(--card)}
+.accordion-btn{width:100%;padding:15px;text-align:left;border:none;background:var(--card);color:var(--text);font-size:16px;cursor:pointer}
+.accordion-btn:hover{background:rgba(56,189,248,0.1)}
+.accordion-content{max-height:0;overflow:hidden;transition:max-height 0.4s ease;padding:0 15px}
+.accordion-content p{padding:10px 0}
+.accordion-item.active .accordion-content{max-height:200px}
+
 </style>
 </head>
 
@@ -94,6 +104,7 @@ nav.active .menu{display:flex}
 <a href="#home">Home</a>
 <a href="#about">About</a>
 <a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
 <a href="#work">Work</a>
 <a href="#contact">Contact</a>
 <span class="toggle" onclick="toggleMode()">Theme</span>
@@ -102,68 +113,163 @@ nav.active .menu{display:flex}
 
 <section id="home" class="hero">
 <h1 class="gradient-text">Sundar Rajan</h1>
-<p class="highlight">Growth Marketing Specialist</p>
-<p>I drive leads, traffic & revenue using SEO, Paid Ads & Automation</p>
+<p class="highlight">Growth Marketing Specialist | SEO, Paid Ads & Revenue Growth</p>
+<p>I help businesses generate leads, increase traffic, and scale revenue using data-driven marketing strategies.</p>
+
 <div class="badges">
-<div class="badge">SEO Expert</div>
+<div class="badge">SEO</div>
 <div class="badge">Paid Ads</div>
 <div class="badge">Automation</div>
 <div class="badge">Analytics</div>
 </div>
+
 <div class="stats">
-<div class="stat"><h3>+28%</h3><p>Traffic</p></div>
+<div class="stat"><h3>+28%</h3><p>Traffic Growth</p></div>
 <div class="stat"><h3>+30%</h3><p>ROAS</p></div>
-<div class="stat"><h3>+22%</h3><p>Leads</p></div>
+<div class="stat"><h3>+22%</h3><p>Lead Growth</p></div>
 </div>
+
 <a href="resume.pdf" class="btn">Download Resume</a>
 </section>
 
 <section class="section fade">
 <h2>Performance Graph</h2>
 <canvas id="growthChart"></canvas>
+<p>Represents traffic growth trend after SEO optimization</p>
 </section>
 
 <section id="about" class="section fade">
 <h2>About Me</h2>
-<p>I am a results-driven Growth Marketing Specialist with 2+ years of experience in SEO, paid media, and marketing automation. I specialize in building data-driven marketing systems that improve traffic, generate high-quality leads, and maximize ROI.</p>
-<p>With hands-on experience in technical SEO, campaign optimization, and analytics, I have successfully improved organic visibility, increased conversion rates, and optimized marketing funnels for better performance.</p>
-<p>I also work on freelance projects implementing schema markup, LLM optimization, sitemap improvements, content strategies, and managing social media to drive engagement and growth.</p>
+<div class="grid">
+
+<div class="card">
+<h3>Who I Am</h3>
+<p>I am a Growth Marketing Specialist with 2+ years of experience focused on SEO, paid media, and performance marketing.</p>
+</div>
+
+<div class="card">
+<h3>What I Do</h3>
+<p>I build data-driven strategies to increase traffic, generate leads, and improve ROI using SEO, ads, and automation.</p>
+</div>
+
+<div class="card">
+<h3>My Expertise</h3>
+<p>Strong in technical SEO, analytics, campaign optimization, and funnel performance improvement.</p>
+</div>
+
+<div class="card">
+<h3>Freelance Work</h3>
+<p>Worked on schema markup, LLM optimization, blogging, and social media management for business growth.</p>
+</div>
+
+</div>
 </section>
 
 <section id="skills" class="section fade">
 <h2>Skills & Expertise</h2>
-<div class="grid">
-<div class="card"><h3>📊 Marketing Skills</h3><p>SEO, Paid Ads, Content Marketing, Social Media, Email Marketing, CRO</p></div>
-<div class="card"><h3>⚙️ Technical Skills</h3><p>GA4, GTM, Search Console, Power BI, Excel, SQL, Python, Schema</p></div>
-<div class="card"><h3>📈 Analytics</h3><p>A/B Testing, UTM Tracking, Dashboarding, Funnel Analysis, ROI Tracking</p></div>
-<div class="card"><h3>💼 Professional Skills</h3><p>Problem Solving, Communication, Strategy, Project Management</p></div>
+
+<div class="accordion">
+
+<div class="accordion-item">
+<button class="accordion-btn">📊 Marketing Skills</button>
+<div class="accordion-content">
+<p>SEO, Paid Ads (Google, Meta, LinkedIn), Content Marketing, Social Media Strategy, Email Marketing, Conversion Rate Optimization (CRO)</p>
 </div>
+</div>
+
+<div class="accordion-item">
+<button class="accordion-btn">⚙️ Technical Skills</button>
+<div class="accordion-content">
+<p>Google Analytics (GA4), Google Tag Manager, Search Console, Power BI, Excel, SQL, Python (Basics), Schema Markup, Sitemap Optimization</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<button class="accordion-btn">📈 Analytics Skills</button>
+<div class="accordion-content">
+<p>A/B Testing, UTM Tracking, Dashboard Creation, Funnel Analysis, ROI Tracking, Performance Optimization</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<button class="accordion-btn">💼 Professional Skills</button>
+<div class="accordion-content">
+<p>Problem Solving, Strategic Thinking, Communication, Project Management, Attention to Detail, Team Collaboration</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="experience" class="section fade">
+<h2>Experience</h2>
+
+<div class="accordion">
+
+<div class="accordion-item">
+<button class="accordion-btn">💼 Freelance Digital Marketing</button>
+<div class="accordion-content">
+<p>Executed SEO strategies, improving organic visibility and traffic growth.</p>
+<p>Implemented schema markup and technical SEO improvements.</p>
+<p>Managed content strategy, blogs, and social media campaigns.</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<button class="accordion-btn">📊 Marketing Analytics Work</button>
+<div class="accordion-content">
+<p>Analyzed campaign performance and optimized conversion funnels.</p>
+<p>Improved ROI through data-driven insights and testing.</p>
+</div>
+</div>
+
+</div>
+
 </section>
 
 <section id="work" class="section fade">
 <h2>Proof of Work</h2>
 <div class="grid">
-<div class="card"><img src="images/ga4-traffic.png"><p>Traffic growth</p></div>
-<div class="card"><img src="images/ads.png"><p>Ads performance</p></div>
-<div class="card"><img src="images/seo.png"><p>SEO results</p></div>
+<div class="card"><img src="images/ga4-traffic.png"><p>Increased traffic by 28% in 3 months using SEO optimization.<br><b>Tools:</b> GA4, Search Console</p></div>
+<div class="card"><img src="images/ads.png"><p>Improved ROAS by 30% through campaign optimization.<br><b>Tools:</b> Google Ads</p></div>
+<div class="card"><img src="images/seo.png"><p>Improved keyword rankings and impressions.<br><b>Tools:</b> SEO Tools</p></div>
 </div>
 </section>
 
 <section id="contact" class="section fade">
-<h2>Contact</h2>
-<p>📧 <a href="mailto:rameshsundarrajan251@gmail.com">Email</a></p>
-<p>📱 <a href="tel:+919360100661">Call</a></p>
+<h2>Let’s Work Together</h2>
+<p>Interested in scaling your business? Let’s connect.</p>
+<p>📧 <a href="mailto:rameshsundarrajan251@gmail.com">Email Me</a></p>
+<p>📱 <a href="tel:+919360100661">Call Me</a></p>
 <p>🔗 <a href="https://linkedin.com/in/sundar-rajanr" target="_blank">LinkedIn</a></p>
 </section>
 
 <footer>
-<p>© 2026 Sundar Rajan</p>
+<div style="max-width:1100px;margin:auto;text-align:left">
+<h3>Sundar Rajan</h3>
+<p style="color:#94a3b8;margin:10px 0">Growth Marketing Specialist focused on SEO, paid ads, and data-driven strategies to help businesses scale traffic, leads, and revenue.</p>
+
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;margin-top:20px">
+<div>
+<p><b>Email:</b> rameshsundarrajan251@gmail.com</p>
+<p><b>Phone:</b> +91 93601 00661</p>
+</div>
+
+<div>
+<p><a href="#home">Home</a></p>
+<p><a href="#about">About</a></p>
+<p><a href="#contact">Contact</a></p>
+</div>
+</div>
+
+<p style="text-align:center;margin-top:20px">© 2026 Sundar Rajan</p>
+</div>
 </footer>
 
 <script>
 function toggleMode(){document.body.classList.toggle('light')}
 function toggleMenu(){document.getElementById('navbar').classList.toggle('active')}
-
 window.onscroll=function(){let s=document.documentElement.scrollTop;let h=document.documentElement.scrollHeight-document.documentElement.clientHeight;document.getElementById("progressBar").style.width=(s/h)*100+"%"}
 
 const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')})});document.querySelectorAll('.fade').forEach(el=>observer.observe(el))
@@ -174,6 +280,17 @@ canvas.width=600;canvas.height=300;
 let p=[10,20,15,30,25,40,35,50,45,60];let pr=0;
 function draw(){ctx.clearRect(0,0,600,300);ctx.beginPath();ctx.moveTo(0,300-p[0]*3);for(let i=1;i<pr;i++){ctx.lineTo(i*60,300-p[i]*3)}ctx.strokeStyle='#38bdf8';ctx.lineWidth=3;ctx.stroke();if(pr<p.length){pr++;requestAnimationFrame(draw)}}
 draw();
+
+
+// Accordion
+const accBtns=document.querySelectorAll('.accordion-btn');
+accBtns.forEach(btn=>{
+btn.addEventListener('click',()=>{
+const item=btn.parentElement;
+item.classList.toggle('active');
+});
+});
+
 </script>
 
 </body>
