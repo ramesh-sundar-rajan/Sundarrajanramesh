@@ -133,12 +133,6 @@ Helping startups & businesses scale through performance marketing.</p>
 <a href="resume.pdf" class="btn">Download Resume</a>
 </section>
 
-<section class="section fade">
-<h2>Performance Graph</h2>
-<canvas id="growthChart"></canvas>
-<p>Represents traffic growth trend after SEO optimization</p>
-</section>
-
 <section id="about" class="section fade">
 <h2>About Me</h2>
 <div class="grid">
@@ -274,13 +268,6 @@ function toggleMenu(){document.getElementById('navbar').classList.toggle('active
 window.onscroll=function(){let s=document.documentElement.scrollTop;let h=document.documentElement.scrollHeight-document.documentElement.clientHeight;document.getElementById("progressBar").style.width=(s/h)*100+"%"}
 
 const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')})});document.querySelectorAll('.fade').forEach(el=>observer.observe(el))
-
-const canvas=document.getElementById('growthChart');
-const ctx=canvas.getContext('2d');
-canvas.width=600;canvas.height=300;
-let p=[10,20,15,30,25,40,35,50,45,60];let pr=0;
-function draw(){ctx.clearRect(0,0,600,300);ctx.beginPath();ctx.moveTo(0,300-p[0]*3);for(let i=1;i<pr;i++){ctx.lineTo(i*60,300-p[i]*3)}ctx.strokeStyle='#38bdf8';ctx.lineWidth=3;ctx.stroke();if(pr<p.length){pr++;requestAnimationFrame(draw)}}
-draw();
 
 
 // Accordion (only one open at a time)
