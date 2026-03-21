@@ -114,7 +114,8 @@ nav.active .menu{display:flex}
 <section id="home" class="hero">
 <h1 class="gradient-text">Sundar Rajan</h1>
 <p class="highlight">Growth Marketing Specialist | SEO, Paid Ads & Revenue Growth</p>
-<p>I help businesses generate leads, increase traffic, and scale revenue using data-driven marketing strategies.</p>
+<p>I help businesses generate leads, increase traffic, and scale revenue using data-driven marketing strategies.
+Helping startups & businesses scale through performance marketing.</p>
 
 <div class="badges">
 <div class="badge">SEO</div>
@@ -231,9 +232,9 @@ nav.active .menu{display:flex}
 <section id="work" class="section fade">
 <h2>Proof of Work</h2>
 <div class="grid">
-<div class="card"><img src="images/ga4-traffic.png"><p>Increased traffic by 28% in 3 months using SEO optimization.<br><b>Tools:</b> GA4, Search Console</p></div>
-<div class="card"><img src="images/ads.png"><p>Improved ROAS by 30% through campaign optimization.<br><b>Tools:</b> Google Ads</p></div>
-<div class="card"><img src="images/seo.png"><p>Improved keyword rankings and impressions.<br><b>Tools:</b> SEO Tools</p></div>
+<div class="card"><img src="images/ga4-traffic.png"><p><b>Role:</b> SEO & Marketing Analyst<br>Increased organic traffic by 28% in 3 months through technical SEO & content optimization.<br><b>Tools:</b> GA4, Search Console</p></div>
+<div class="card"><img src="images/ads.png"><p><b>Role:</b> Performance Marketer<br>Improved ROAS by 30% by optimizing campaigns and targeting strategy.<br><b>Tools:</b> Google Ads</p></div>
+<div class="card"><img src="images/seo.png"><p><b>Role:</b> SEO Analyst<br>Improved keyword rankings and search impressions through on-page & technical SEO.<br><b>Tools:</b> SEO Tools</p></div>
 </div>
 </section>
 
@@ -282,12 +283,15 @@ function draw(){ctx.clearRect(0,0,600,300);ctx.beginPath();ctx.moveTo(0,300-p[0]
 draw();
 
 
-// Accordion
+// Accordion (only one open at a time)
 const accBtns=document.querySelectorAll('.accordion-btn');
 accBtns.forEach(btn=>{
 btn.addEventListener('click',()=>{
-const item=btn.parentElement;
-item.classList.toggle('active');
+const current=btn.parentElement;
+document.querySelectorAll('.accordion-item').forEach(item=>{
+if(item!==current){item.classList.remove('active');}
+});
+current.classList.toggle('active');
 });
 });
 
