@@ -31,7 +31,7 @@ transition:0.3s;
 overflow-x:hidden;
 }
 
-/* MARKETING BACKGROUND EFFECT */
+/* BACKGROUND */
 body::before{
 content:"";
 position:fixed;
@@ -72,15 +72,14 @@ padding:20px;
 .hero p{margin:10px 0}
 .highlight{color:var(--accent)}
 
-.badges{
-display:flex;gap:10px;margin-top:15px;flex-wrap:wrap;justify-content:center
+.gradient-text {
+background: linear-gradient(90deg, #38bdf8, #6366f1);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
 }
-.badge{
-background:var(--card);
-padding:6px 12px;
-border-radius:20px;
-font-size:12px;
-}
+
+.badges{display:flex;gap:10px;margin-top:15px;flex-wrap:wrap;justify-content:center}
+.badge{background:var(--card);padding:6px 12px;border-radius:20px;font-size:12px}
 
 .section{padding:100px 20px;max-width:1100px;margin:auto}
 .section h2{text-align:center;margin-bottom:20px}
@@ -97,25 +96,10 @@ position:relative;
 overflow:hidden;
 }
 
-.card::before{
-content:"";
-position:absolute;
-width:100%;height:100%;
-background:linear-gradient(120deg, transparent, rgba(56,189,248,0.2), transparent);
-top:-100%;left:0;
-transition:0.5s;
-}
-
-.card:hover::before{top:100%}
 .card:hover{transform:translateY(-8px)}
 
-.stats{
-display:flex;justify-content:space-around;margin-top:30px;flex-wrap:wrap
-}
-.stat{
-text-align:center;
-margin:10px;
-}
+.stats{display:flex;justify-content:space-around;margin-top:30px;flex-wrap:wrap}
+.stat{text-align:center;margin:10px}
 .stat h3{color:var(--accent);font-size:28px}
 
 .btn{margin-top:20px;padding:12px 25px;background:var(--accent);color:#000;border-radius:25px;text-decoration:none}
@@ -123,18 +107,33 @@ margin:10px;
 .fade{opacity:0;transform:translateY(30px);transition:1s}
 .fade.show{opacity:1;transform:translateY(0)}
 
-footer{text-align:center;padding:20px;background:var(--card)}
+/* Floating icons */
+.icon{position:absolute;opacity:0.1;animation:float 6s infinite ease-in-out}
+.icon1{top:20%;left:10%}
+.icon2{top:60%;right:10%}
+.icon3{bottom:10%;left:30%}
 
-/* GRAPH */
-.graph-container{background:var(--card);padding:25px;border-radius:15px}
+@keyframes float{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-20px)}
+}
+
+/* Scroll bar */
+#progressBar{position:fixed;top:0;left:0;height:4px;background:#38bdf8;width:0%;z-index:9999}
+
+/* Graph */
 canvas{width:100%;max-width:600px;margin:auto;display:block}
 
-/* PROOF */
-.proof img{width:100%;border-radius:10px;margin-top:10px}
+footer{text-align:center;padding:20px;background:var(--card)}
 </style>
 </head>
 
 <body>
+
+<div id="progressBar"></div>
+<div class="icon icon1">📊</div>
+<div class="icon icon2">📈</div>
+<div class="icon icon3">💰</div>
 
 <nav>
 <div><b>Sundar</b></div>
@@ -149,7 +148,7 @@ canvas{width:100%;max-width:600px;margin:auto;display:block}
 </nav>
 
 <section id="home" class="hero">
-<h1>Sundar Rajan</h1>
+<h1 class="gradient-text">Sundar Rajan</h1>
 <p class="highlight">Growth Marketing Specialist</p>
 <p>I drive leads, traffic & revenue using SEO, Paid Ads & Automation</p>
 
@@ -169,69 +168,58 @@ canvas{width:100%;max-width:600px;margin:auto;display:block}
 <a href="resume.pdf" class="btn">Download Resume</a>
 </section>
 
+<section class="section fade">
+<h2>Performance Graph</h2>
+<canvas id="growthChart"></canvas>
+</section>
+
 <section id="about" class="section fade">
 <h2>About Me</h2>
-<p>I specialize in performance marketing, helping brands grow through SEO, paid campaigns, and data-driven strategies.</p>
+<p>
+I am a results-driven Growth Marketing Specialist with 2+ years of experience in SEO, paid media, and marketing automation. I specialize in building data-driven marketing systems that improve traffic, generate high-quality leads, and maximize ROI.
+</p>
+<p>
+With hands-on experience in technical SEO, campaign optimization, and analytics, I have successfully improved organic visibility, increased conversion rates, and optimized marketing funnels for better performance. I enjoy working at the intersection of marketing, data, and technology to create scalable growth strategies.
+</p>
+<p>
+Currently, I am also working on freelance projects where I implement advanced SEO techniques such as schema markup, LLMs.txt optimization, sitemap improvements, and content strategy, along with managing social media and blogging activities to drive engagement and brand growth.
+</p>
 </section>
 
 <section id="skills" class="section fade">
-<h2>Core Skills</h2>
+<h2>Skills & Expertise</h2>
+
 <div class="grid">
-<div class="card">SEO & Technical Optimization</div>
-<div class="card">Google, Meta Ads</div>
-<div class="card">Email Automation</div>
-<div class="card">Analytics (GA4, Power BI)</div>
+
+<div class="card">
+<h3>📊 Marketing Skills</h3>
+<p>SEO (Technical + On-page + Off-page), Paid Ads (Google, Meta, LinkedIn), Content Marketing, Social Media Strategy, Email Marketing, Conversion Rate Optimization (CRO)</p>
+</div>
+
+<div class="card">
+<h3>⚙️ Technical Skills</h3>
+<p>Google Analytics (GA4), Google Tag Manager, Search Console, Power BI, Excel, Basic SQL, Python (Data Analysis), Schema Markup, Sitemap Optimization</p>
+</div>
+
+<div class="card">
+<h3>📈 Analytics & Tools</h3>
+<p>Performance Tracking, Campaign Analysis, A/B Testing, UTM Tracking, Dashboard Creation, Data Visualization, ROI & Funnel Analysis</p>
+</div>
+
+<div class="card">
+<h3>💼 Professional Skills</h3>
+<p>Problem Solving, Strategic Thinking, Communication, Project Management, Attention to Detail, Cross-functional Collaboration</p>
+</div>
+
 </div>
 </section>
 
 <section id="work" class="section fade">
-<h2>Marketing Work</h2>
-<div class="grid">
-<div class="card">
-<h3>SEO Growth</h3>
-<p>Improved rankings and traffic through technical SEO and content strategy.</p>
-</div>
-<div class="card">
-<h3>Paid Ads</h3>
-<p>Optimized campaigns for better ROI and lead generation.</p>
-</div>
-<div class="card">
-<h3>Freelance Marketing</h3>
-<p>Schema, LLMs optimization, blogging, and social media execution.</p>
-</div>
-</div>
-</section>
-
-<section class="section fade">
-<h2>Performance Growth (Analytics)</h2>
-<div class="graph-container">
-<canvas id="growthChart"></canvas>
-<p style="text-align:center;margin-top:15px">Traffic growth trend based on SEO & marketing optimization</p>
-</div>
-</section>
-
-<section class="section fade proof">
 <h2>Proof of Work</h2>
 <div class="grid">
-
-<div class="card">
-<h3>Google Analytics</h3>
-<img src="images/ga4-traffic.png">
-<p>Consistent traffic growth through SEO & channel strategy</p>
-</div>
-
-<div class="card">
-<h3>Ads Performance</h3>
-<img src="images/ads.png">
-<p>Improved ROAS and reduced cost per lead</p>
-</div>
-
-<div class="card">
-<h3>SEO Performance</h3>
-<img src="images/seo.png">
-<p>Increase in impressions and keyword rankings</p>
-</div>
-
+<div class="card"><img src="images/ga4-traffic.png"><p>Traffic growth</p></div>
+<div class="card"><img src="images/ads.png"><p>Ads performance</p></div>
+<div class="card"><img src="images/seo.png"><p>SEO results</p></div>
 </div>
 </section>
 
@@ -239,7 +227,7 @@ canvas{width:100%;max-width:600px;margin:auto;display:block}
 <h2>Contact</h2>
 <p>📧 <a href="mailto:rameshsundarrajan251@gmail.com">rameshsundarrajan251@gmail.com</a></p>
 <p>📱 <a href="tel:+919360100661">+91 93601 00661</a></p>
-<p>🔗 <a href="https://linkedin.com/in/sundar-rajanr" target="_blank">LinkedIn Profile</a></p>
+<p>🔗 <a href="https://linkedin.com/in/sundar-rajanr" target="_blank">LinkedIn</a></p>
 </section>
 
 <footer>
@@ -250,35 +238,31 @@ canvas{width:100%;max-width:600px;margin:auto;display:block}
 function toggleMode(){document.body.classList.toggle('light')}
 
 const observer=new IntersectionObserver(entries=>{
-entries.forEach(entry=>{
-if(entry.isIntersecting){entry.target.classList.add('show')}
-})
+entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show')}})
 })
 document.querySelectorAll('.fade').forEach(el=>observer.observe(el))
-// GRAPH ANIMATION
+
+// Scroll bar
+window.onscroll=function(){
+let scrollTop=document.documentElement.scrollTop;
+let height=document.documentElement.scrollHeight-document.documentElement.clientHeight;
+document.getElementById("progressBar").style.width=(scrollTop/height)*100+"%";
+}
+
+// Graph
 const canvas=document.getElementById('growthChart');
 const ctx=canvas.getContext('2d');
 canvas.width=600;canvas.height=300;
-
 let points=[10,20,15,30,25,40,35,50,45,60];
 let progress=0;
-
 function drawGraph(){
 ctx.clearRect(0,0,600,300);
 ctx.beginPath();
 ctx.moveTo(0,300-points[0]*3);
-
-for(let i=1;i<progress;i++){
-ctx.lineTo(i*60,300-points[i]*3);
-}
-
-ctx.strokeStyle='#38bdf8';
-ctx.lineWidth=3;
-ctx.stroke();
-
+for(let i=1;i<progress;i++){ctx.lineTo(i*60,300-points[i]*3)}
+ctx.strokeStyle='#38bdf8';ctx.lineWidth=3;ctx.stroke();
 if(progress<points.length){progress++;requestAnimationFrame(drawGraph)}
 }
-
 drawGraph();
 </script>
 
