@@ -24,15 +24,8 @@
 }
 
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{
-font-family:'Poppins',sans-serif;
-background:var(--bg);
-color:var(--text);
-transition:0.3s;
-overflow-x:hidden;
-}
+body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--text);transition:0.3s}
 
-/* BACKGROUND */
 body::before{
 content:"";
 position:fixed;
@@ -50,33 +43,25 @@ nav{
 position:fixed;width:100%;top:0;
 background:rgba(17,24,39,0.8);
 backdrop-filter:blur(10px);
-padding:15px 30px;
-display:flex;justify-content:space-between;z-index:1000
+padding:15px 20px;
+display:flex;justify-content:space-between;align-items:center;z-index:1000
 }
 
-nav a{margin:0 10px;color:var(--text);text-decoration:none}
+nav a{margin:8px 10px;color:var(--text);text-decoration:none}
 nav a:hover{color:var(--accent)}
+
+.menu-btn{display:none;font-size:22px;cursor:pointer}
 
 .toggle{cursor:pointer;background:var(--accent);padding:6px 12px;border-radius:20px;color:#000}
 
-.hero{
-height:100vh;
-display:flex;
-flex-direction:column;
-justify-content:center;
-align-items:center;
-text-align:center;
-padding:20px;
-}
-
-.hero h1{font-size:52px}
-.hero p{margin:10px 0}
+.hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
+.hero h1{font-size:48px}
 .highlight{color:var(--accent)}
 
-.gradient-text {
-background: linear-gradient(90deg, #38bdf8, #6366f1);
--webkit-background-clip: text;
--webkit-text-fill-color: transparent;
+.gradient-text{
+background:linear-gradient(90deg,#38bdf8,#6366f1);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
 }
 
 .badges{display:flex;gap:10px;margin-top:15px;flex-wrap:wrap;justify-content:center}
@@ -84,116 +69,47 @@ background: linear-gradient(90deg, #38bdf8, #6366f1);
 
 .section{padding:100px 20px;max-width:1100px;margin:auto}
 .section h2{text-align:center;margin-bottom:20px}
-.section p{text-align:center;margin-bottom:30px;color:#94a3b8}
+.section p{text-align:center;margin-bottom:20px;color:#94a3b8}
 
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
 
-.card{
-background:var(--card);
-padding:25px;
-border-radius:15px;
-transition:0.3s;
-position:relative;
-overflow:hidden;
-}
+.card{background:var(--card);padding:20px;border-radius:15px}
+.card:hover{transform:translateY(-6px)}
 
-.card:hover{transform:translateY(-8px)}
-
-.stats{display:flex;justify-content:space-around;margin-top:30px;flex-wrap:wrap}
-.stat{text-align:center;margin:10px}
-.stat h3{color:var(--accent);font-size:28px}
+.stats{display:flex;gap:20px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+.stat{text-align:center}
+.stat h3{color:var(--accent)}
 
 .btn{margin-top:20px;padding:12px 25px;background:var(--accent);color:#000;border-radius:25px;text-decoration:none}
 
 .fade{opacity:0;transform:translateY(30px);transition:1s}
 .fade.show{opacity:1;transform:translateY(0)}
 
-/* Floating icons */
-.icon{position:absolute;opacity:0.1;animation:float 6s infinite ease-in-out}
+.icon{position:absolute;opacity:0.1;animation:float 6s infinite}
 .icon1{top:20%;left:10%}
 .icon2{top:60%;right:10%}
 .icon3{bottom:10%;left:30%}
 
-@keyframes float{
-0%,100%{transform:translateY(0)}
-50%{transform:translateY(-20px)}
-}
+@keyframes float{50%{transform:translateY(-20px)}}
 
-/* Scroll bar */
 #progressBar{position:fixed;top:0;left:0;height:4px;background:#38bdf8;width:0%;z-index:9999}
 
-/* Graph */
 canvas{width:100%;max-width:600px;margin:auto;display:block}
 
 footer{text-align:center;padding:20px;background:var(--card)}
 
-
-/* MOBILE OPTIMIZATION */
-@media (max-width: 768px) {
-
-nav {
-flex-direction: column;
-align-items: flex-start;
-padding: 10px 20px;
+/* MOBILE */
+@media(max-width:768px){
+.menu-btn{display:block}
+nav{flex-wrap:wrap}
+nav .menu{display:none;width:100%;flex-direction:column}
+nav.active .menu{display:flex}
+.hero{padding-top:120px;height:auto}
+.hero h1{font-size:32px}
+.grid{grid-template-columns:1fr}
+.stats{flex-direction:column}
+.btn{width:100%}
 }
-
-nav div:last-child {
-display: flex;
-flex-wrap: wrap;
-gap: 10px;
-margin-top: 10px;
-}
-
-.hero {
-padding: 100px 15px 40px;
-height: auto;
-}
-
-.hero h1 {
-font-size: 34px;
-line-height: 1.2;
-}
-
-.hero p {
-font-size: 14px;
-}
-
-.badges {
-justify-content: center;
-}
-
-.stats {
-flex-direction: column;
-align-items: center;
-}
-
-.stat h3 {
-font-size: 22px;
-}
-
-.section {
-padding: 60px 15px;
-}
-
-.grid {
-grid-template-columns: 1fr;
-}
-
-.card {
-padding: 20px;
-}
-
-.btn {
-width: 100%;
-text-align: center;
-}
-
-canvas {
-width: 100% !important;
-}
-
-}
-
 </style>
 </head>
 
@@ -204,14 +120,18 @@ width: 100% !important;
 <div class="icon icon2">📈</div>
 <div class="icon icon3">💰</div>
 
-<nav>
+<nav id="navbar">
+
 <div>
-<a href="#home" style="text-decoration:none;color:inherit;font-weight:bold;display:flex;align-items:center;gap:8px;">
-<img src="logo.png" alt="logo" style="width:30px;height:30px;border-radius:50%;">
+<a href="#home" style="display:flex;align-items:center;gap:8px;color:inherit;text-decoration:none;font-weight:bold">
+<img src="logo.png" style="width:30px;height:30px;border-radius:50%">
 <span>Sundar</span>
 </a>
 </div>
-<div>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<div class="menu">
 <a href="#home">Home</a>
 <a href="#about">About</a>
 <a href="#skills">Skills</a>
@@ -219,6 +139,7 @@ width: 100% !important;
 <a href="#contact">Contact</a>
 <span class="toggle" onclick="toggleMode()">Theme</span>
 </div>
+
 </nav>
 
 <section id="home" class="hero">
@@ -249,42 +170,16 @@ width: 100% !important;
 
 <section id="about" class="section fade">
 <h2>About Me</h2>
-<p>
-I am a results-driven Growth Marketing Specialist with 2+ years of experience in SEO, paid media, and marketing automation. I specialize in building data-driven marketing systems that improve traffic, generate high-quality leads, and maximize ROI.
-</p>
-<p>
-With hands-on experience in technical SEO, campaign optimization, and analytics, I have successfully improved organic visibility, increased conversion rates, and optimized marketing funnels for better performance. I enjoy working at the intersection of marketing, data, and technology to create scalable growth strategies.
-</p>
-<p>
-Currently, I am also working on freelance projects where I implement advanced SEO techniques such as schema markup, LLMs.txt optimization, sitemap improvements, and content strategy, along with managing social media and blogging activities to drive engagement and brand growth.
-</p>
+<p>I am a Growth Marketing Specialist focused on SEO, Ads, and data-driven strategies to scale business growth.</p>
 </section>
 
 <section id="skills" class="section fade">
-<h2>Skills & Expertise</h2>
-
+<h2>Skills</h2>
 <div class="grid">
-
-<div class="card">
-<h3>📊 Marketing Skills</h3>
-<p>SEO (Technical + On-page + Off-page), Paid Ads (Google, Meta, LinkedIn), Content Marketing, Social Media Strategy, Email Marketing, Conversion Rate Optimization (CRO)</p>
-</div>
-
-<div class="card">
-<h3>⚙️ Technical Skills</h3>
-<p>Google Analytics (GA4), Google Tag Manager, Search Console, Power BI, Excel, Basic SQL, Python (Data Analysis), Schema Markup, Sitemap Optimization</p>
-</div>
-
-<div class="card">
-<h3>📈 Analytics & Tools</h3>
-<p>Performance Tracking, Campaign Analysis, A/B Testing, UTM Tracking, Dashboard Creation, Data Visualization, ROI & Funnel Analysis</p>
-</div>
-
-<div class="card">
-<h3>💼 Professional Skills</h3>
-<p>Problem Solving, Strategic Thinking, Communication, Project Management, Attention to Detail, Cross-functional Collaboration</p>
-</div>
-
+<div class="card">Marketing Skills</div>
+<div class="card">Technical Skills</div>
+<div class="card">Analytics</div>
+<div class="card">Professional Skills</div>
 </div>
 </section>
 
@@ -299,8 +194,8 @@ Currently, I am also working on freelance projects where I implement advanced SE
 
 <section id="contact" class="section fade">
 <h2>Contact</h2>
-<p>📧 <a href="mailto:rameshsundarrajan251@gmail.com">rameshsundarrajan251@gmail.com</a></p>
-<p>📱 <a href="tel:+919360100661">+91 93601 00661</a></p>
+<p>📧 <a href="mailto:rameshsundarrajan251@gmail.com">Email</a></p>
+<p>📱 <a href="tel:+919360100661">Call</a></p>
 <p>🔗 <a href="https://linkedin.com/in/sundar-rajanr" target="_blank">LinkedIn</a></p>
 </section>
 
@@ -310,34 +205,33 @@ Currently, I am also working on freelance projects where I implement advanced SE
 
 <script>
 function toggleMode(){document.body.classList.toggle('light')}
+function toggleMenu(){document.getElementById('navbar').classList.toggle('active')}
+
+window.onscroll=function(){
+let s=document.documentElement.scrollTop;
+let h=document.documentElement.scrollHeight-document.documentElement.clientHeight;
+document.getElementById("progressBar").style.width=(s/h)*100+"%";
+}
 
 const observer=new IntersectionObserver(entries=>{
-entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show')}})
+entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')})
 })
 document.querySelectorAll('.fade').forEach(el=>observer.observe(el))
 
-// Scroll bar
-window.onscroll=function(){
-let scrollTop=document.documentElement.scrollTop;
-let height=document.documentElement.scrollHeight-document.documentElement.clientHeight;
-document.getElementById("progressBar").style.width=(scrollTop/height)*100+"%";
-}
-
-// Graph
 const canvas=document.getElementById('growthChart');
 const ctx=canvas.getContext('2d');
 canvas.width=600;canvas.height=300;
-let points=[10,20,15,30,25,40,35,50,45,60];
-let progress=0;
-function drawGraph(){
+let p=[10,20,15,30,25,40,35,50,45,60];
+let pr=0;
+function draw(){
 ctx.clearRect(0,0,600,300);
 ctx.beginPath();
-ctx.moveTo(0,300-points[0]*3);
-for(let i=1;i<progress;i++){ctx.lineTo(i*60,300-points[i]*3)}
+ctx.moveTo(0,300-p[0]*3);
+for(let i=1;i<pr;i++){ctx.lineTo(i*60,300-p[i]*3)}
 ctx.strokeStyle='#38bdf8';ctx.lineWidth=3;ctx.stroke();
-if(progress<points.length){progress++;requestAnimationFrame(drawGraph)}
+if(pr<p.length){pr++;requestAnimationFrame(draw)}
 }
-drawGraph();
+draw();
 </script>
 
 </body>
