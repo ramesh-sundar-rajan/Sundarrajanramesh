@@ -126,6 +126,74 @@ overflow:hidden;
 canvas{width:100%;max-width:600px;margin:auto;display:block}
 
 footer{text-align:center;padding:20px;background:var(--card)}
+
+
+/* MOBILE OPTIMIZATION */
+@media (max-width: 768px) {
+
+nav {
+flex-direction: column;
+align-items: flex-start;
+padding: 10px 20px;
+}
+
+nav div:last-child {
+display: flex;
+flex-wrap: wrap;
+gap: 10px;
+margin-top: 10px;
+}
+
+.hero {
+padding: 100px 15px 40px;
+height: auto;
+}
+
+.hero h1 {
+font-size: 34px;
+line-height: 1.2;
+}
+
+.hero p {
+font-size: 14px;
+}
+
+.badges {
+justify-content: center;
+}
+
+.stats {
+flex-direction: column;
+align-items: center;
+}
+
+.stat h3 {
+font-size: 22px;
+}
+
+.section {
+padding: 60px 15px;
+}
+
+.grid {
+grid-template-columns: 1fr;
+}
+
+.card {
+padding: 20px;
+}
+
+.btn {
+width: 100%;
+text-align: center;
+}
+
+canvas {
+width: 100% !important;
+}
+
+}
+
 </style>
 </head>
 
