@@ -1,0 +1,147 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 90vh;
+  padding: 0 10%;
+  gap: 4rem;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+/* The small subtle badge above the title */
+.hero-badge {
+  display: inline-block;
+  background: var(--surface);
+  padding: 0.5rem 1rem;
+  border-radius: 100px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 2rem;
+  border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.hero h1 {
+  font-size: 4.5rem;
+  line-height: 1.05;
+  color: var(--text-main);
+  letter-spacing: -0.03em;
+  margin-bottom: 1.5rem;
+}
+
+.hero h1 span {
+  color: var(--text-muted); /* Subdued color for emphasis */
+}
+
+.hero p {
+  font-size: 1.25rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+  max-width: 500px;
+}
+
+/* Button Container */
+.hero-actions {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.btn-primary {
+  background: var(--text-main);
+  color: #fff;
+  padding: 1rem 2.5rem;
+  border-radius: 16px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  transition: var(--transition);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.btn-secondary {
+  background: var(--surface);
+  color: var(--text-main);
+  padding: 1rem 2.5rem;
+  border-radius: 16px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.btn-secondary:active {
+  box-shadow: var(--shadow-inset);
+  transform: translateY(1px);
+}
+
+/* The Floating Visual Element */
+.hero-visual {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+/* Update your existing .floating-card styles */
+.floating-card {
+  text-decoration: none; /* Removes the underline */
+  width: 280px;
+  height: 160px;
+  background: var(--surface);
+  border-radius: 30px;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(-5deg);
+  animation: float 6s ease-in-out infinite;
+  transition: var(--transition); /* Smoothly transition the hover effects */
+  cursor: pointer;
+  border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.floating-card:hover {
+  /* When hovering, we pause the animation slightly and lift it higher */
+  transform: translateY(-10px) rotate(0deg) scale(1.05);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+  border-color: var(--text-main);
+}
+
+.card-inner {
+  color: var(--text-main);
+  font-weight: 600;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+}
+
+.card-inner span {
+  letter-spacing: -0.5px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 8rem;
+  }
+  .hero-actions {
+    justify-content: center;
+  }
+  .hero h1 {
+    font-size: 3rem;
+  }
+  .hero-visual {
+    display: none;
+  } /* Hide the card on mobile to save space */
+}

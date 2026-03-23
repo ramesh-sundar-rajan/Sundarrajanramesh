@@ -1,288 +1,482 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sundar Rajan | Growth Marketing Portfolio</title>
-<link rel="icon" href="logo.png">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sundar Rajan | Growth Marketing Portfolio</title>
+    <link rel="icon" href="logo.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./Styles/index.css" />
+    <link rel="stylesheet" href="./Styles/header.css" />
+    <link rel="stylesheet" href="./Styles/hero.css" />
+    <link rel="stylesheet" href="./Styles/about.css" />
+    <link rel="stylesheet" href="./Styles/skills.css" />
+    <link rel="stylesheet" href="./Styles/experience.css" />
+    <link rel="stylesheet" href="./Styles/work.css" />
+    <link rel="stylesheet" href="./Styles/contact.css" />
+    <link rel="stylesheet" href="./Styles/footer.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo">
+          <img
+            src="logo.png"
+            style="width: 30px; height: 30px; border-radius: 50%"
+          />
+          <span>Sundar</span>
+        </a>
 
-<style>
-:root{--bg:#0b0f19;--text:#ffffff;--card:#111827;--accent:#38bdf8}
-.light{--bg:#f5f5f5;--text:#111;--card:#ffffff;--accent:#2563eb}
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--text);transition:0.3s;line-height:1.7}
+        <!-- <div class="menu-btn" onclick="toggleMenu()">☰</div> -->
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#work">Work</a>
+          <a href="#contact" class="nav-btn-sm">Contact</a>
+          <span class="toggle" onclick="toggleMode()">Theme</span>
+        </div>
+      </div>
+    </nav>
 
-body::before{content:"";position:fixed;top:0;left:0;width:100%;height:100%;background:
-radial-gradient(circle at 20% 30%, rgba(56,189,248,0.15), transparent 40%),
-radial-gradient(circle at 80% 70%, rgba(59,130,246,0.15), transparent 40%),
-linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
-linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
-background-size:100% 100%,100% 100%,40px 40px,40px 40px;z-index:-1}
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <span class="hero-badge">Available for 2026 Projects</span>
+        <h1>Hello I'm<br /><span>Sundar Rajan Ramesh</span> .</h1>
+        <p>
+          I help businesses generate leads, increase traffic, and scale revenue
+          using data-driven marketing strategies. Helping startups & businesses
+          scale through performance marketing.
+        </p>
 
-nav{position:fixed;width:100%;top:0;background:rgba(17,24,39,0.8);backdrop-filter:blur(10px);padding:15px 20px;display:flex;justify-content:space-between;align-items:center;z-index:1000}
-nav a{margin:8px 10px;color:var(--text);text-decoration:none}
-nav a:hover{color:var(--accent)}
-.menu-btn{display:none;font-size:22px;cursor:pointer}
-.toggle{cursor:pointer;background:var(--accent);padding:6px 12px;border-radius:20px;color:#000}
+        <div class="hero-actions">
+          <a href="#work" class="btn-primary">View My Work</a>
+          <a href="#contact" class="btn-secondary">Let's Talk</a>
+        </div>
+      </div>
 
-.hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
-.hero h1{font-size:48px}
-.highlight{color:var(--accent)}
-.gradient-text{background:linear-gradient(90deg,#38bdf8,#6366f1);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+      <div class="hero-visual">
+        <a href="resume.pdf" download class="floating-card">
+          <div class="card-inner">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              style="margin-right: 8px; vertical-align: middle"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download Resume</span>
+          </div>
+        </a>
+      </div>
+    </section>
 
-.badges{display:flex;gap:10px;margin-top:15px;flex-wrap:wrap;justify-content:center}
-.badge{background:var(--card);padding:6px 12px;border-radius:20px;font-size:12px}
+    <!-- About -->
+    <section id="about" class="about-tactile section fade">
+      <div class="about-container">
+        <div class="about-main">
+          <span class="hero-badge">The Strategist</span>
+          <h2>Turning data into <br /><span>measurable growth.</span></h2>
+          <p class="lead-text">
+            I am a Growth Marketing Specialist with 2+ years of experience
+            focused on the intersection of
+            <strong>SEO, paid media, and performance architecture.</strong>
+          </p>
+          <p>
+            I don't just "run ads." I build data-driven systems that increase
+            traffic, generate high-quality leads, and improve ROI. My approach
+            combines technical SEO precision with the creative strategy required
+            for modern performance marketing.
+          </p>
 
-.section{padding:100px 20px;max-width:1100px;margin:auto}
-.section h2{text-align:center;margin-bottom:20px}
-.section p{text-align:center;margin-bottom:20px;color:#94a3b8;line-height:1.7}
+          <div class="about-signature">
+            <p>
+              Currently focused on <strong>LLM Optimization</strong> and
+              <strong>Schema Architecture</strong>.
+            </p>
+          </div>
+        </div>
 
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
-.card{background:var(--card);padding:20px;border-radius:15px}
-.card:hover{transform:translateY(-6px)}
+        <div class="about-sidebar">
+          <div class="mini-bento tactile-card">
+            <h4>Who I Am</h4>
+            <p>Growth Specialist & SEO Architect based in India.</p>
+          </div>
 
-.stats{display:flex;gap:20px;justify-content:center;margin-top:20px;flex-wrap:wrap}
-.stat{text-align:center}
-.stat h3{color:var(--accent)}
+          <div class="mini-bento tactile-card highlight-accent">
+            <h4>Experience</h4>
+            <p>2+ Years in Performance Marketing & SEO.</p>
+          </div>
 
-.btn{margin-top:20px;padding:12px 25px;background:var(--accent);color:#000;border-radius:25px;text-decoration:none}
+          <div class="mini-bento tactile-card">
+            <h4>Philosophy</h4>
+            <p>Data-driven decisions over "gut feelings."</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-.fade{opacity:0;transform:translateY(30px);transition:1s}
-.fade.show{opacity:1;transform:translateY(0)}
+    <!-- Skills -->
+    <section id="skills" class="skills-tactile section fade">
+      <div class="section-header">
+        <span class="hero-badge">Expertise</span>
+        <h2>Tech Stack & Strategy</h2>
+      </div>
 
-.icon{position:absolute;opacity:0.1;animation:float 6s infinite}
-.icon1{top:20%;left:10%}
-.icon2{top:60%;right:10%}
-.icon3{bottom:10%;left:30%}
-@keyframes float{50%{transform:translateY(-20px)}}
+      <div class="skills-grid">
+        <div class="skill-card tactile-card">
+          <div class="skill-icon">🎯</div>
+          <h3>Growth & Paid Media</h3>
+          <div class="tool-cloud">
+            <span class="pill">Google Ads</span>
+            <span class="pill">Meta Ads</span>
+            <span class="pill">LinkedIn Ads</span>
+            <span class="pill">Performance Marketing</span>
+            <span class="pill">CRO</span>
+            <span class="pill">Lead Gen</span>
+          </div>
+        </div>
 
-#progressBar{position:fixed;top:0;left:0;height:4px;background:#38bdf8;width:0%;z-index:9999}
-canvas{width:100%;max-width:600px;margin:auto;display:block}
-footer{text-align:center;padding:20px;background:var(--card)}
+        <div class="skill-card tactile-card">
+          <div class="skill-icon">📊</div>
+          <h3>Analytics & Insights</h3>
+          <div class="tool-cloud">
+            <span class="pill">GA4</span>
+            <span class="pill">GTM</span>
+            <span class="pill">Search Console</span>
+            <span class="pill">Power BI</span>
+            <span class="pill">A/B Testing</span>
+            <span class="pill">SQL</span>
+          </div>
+        </div>
 
-@media(max-width:768px){
-.menu-btn{display:block}
-nav{flex-wrap:wrap}
-nav .menu{display:none;width:100%;flex-direction:column}
-nav.active .menu{display:flex}
-.hero{padding-top:120px;height:auto}
-.hero h1{font-size:32px}
-.grid{grid-template-columns:1fr}
-.stats{flex-direction:column}
-.btn{width:100%}
-}
+        <div class="skill-card tactile-card">
+          <div class="skill-icon">⚙️</div>
+          <h3>Technical SEO</h3>
+          <div class="tool-cloud">
+            <span class="pill">Schema Markup</span>
+            <span class="pill">Sitemap Opt.</span>
+            <span class="pill">Ahrefs</span>
+            <span class="pill">Semrush</span>
+            <span class="pill">Python (Basics)</span>
+            <span class="pill">LLM Optimization</span>
+          </div>
+        </div>
 
+        <div class="skill-card tactile-card highlight-pill-section">
+          <div class="skill-icon">🧠</div>
+          <h3>Core Strategy</h3>
+          <div class="tool-cloud">
+            <span class="pill">Funnel Design</span>
+            <span class="pill">Content Clusters</span>
+            <span class="pill">Automation</span>
+            <span class="pill">Strategic Thinking</span>
+            <span class="pill">Git / Version Control</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-/* ACCORDION */
-.accordion-item{margin-bottom:15px;border-radius:10px;overflow:hidden;background:var(--card)}
-.accordion-btn{width:100%;padding:15px;text-align:left;border:none;background:var(--card);color:var(--text);font-size:16px;cursor:pointer}
-.accordion-btn:hover{background:rgba(56,189,248,0.1)}
-.accordion-content{max-height:0;overflow:hidden;transition:max-height 0.4s ease;padding:0 15px}
-.accordion-content p{padding:10px 0}
-.accordion-item.active .accordion-content{max-height:200px}
+    <!-- Experiene -->
+    <section id="experience" class="experience-tactile section fade">
+      <div class="section-header">
+        <span class="hero-badge">Career Path</span>
+        <h2>Experience</h2>
+      </div>
 
-</style>
-</head>
+      <div class="timeline-container">
+        <div class="timeline-line"></div>
 
-<body>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2023 — Present</div>
+          <div class="timeline-card tactile-card">
+            <span class="tag">Active Role</span>
+            <h3>Freelance Growth Strategist</h3>
+            <p class="company-sub">Self-Employed • Performance Marketing</p>
+            <ul class="exp-list">
+              <li>
+                Executed SEO strategies driving organic visibility and
+                <strong>28%+ traffic growth</strong>.
+              </li>
+              <li>
+                Implemented advanced <strong>Schema Markup</strong> and
+                technical audits for SaaS clients.
+              </li>
+              <li>
+                Orchestrated content clusters and social media campaigns for
+                localized business growth.
+              </li>
+            </ul>
+          </div>
+        </div>
 
-<div id="progressBar"></div>
-<div class="icon icon1">📊</div>
-<div class="icon icon2">📈</div>
-<div class="icon icon3">💰</div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2022 — 2023</div>
+          <div class="timeline-card tactile-card">
+            <h3>Marketing Analytics Specialist</h3>
+            <p class="company-sub">Contract • Data & Optimization</p>
+            <ul class="exp-list">
+              <li>
+                Translated complex GA4 datasets into actionable campaign
+                optimizations.
+              </li>
+              <li>
+                Built <strong>conversion funnels</strong> that reduced lead
+                acquisition costs by 15%.
+              </li>
+              <li>
+                Performed rigorous A/B testing on landing pages to maximize
+                ROAS.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<nav id="navbar">
-<div>
-<a href="#home" style="display:flex;align-items:center;gap:8px;color:inherit;text-decoration:none;font-weight:bold">
-<img src="logo.png" style="width:30px;height:30px;border-radius:50%">
-<span>Sundar</span>
-</a>
-</div>
-<div class="menu-btn" onclick="toggleMenu()">☰</div>
-<div class="menu">
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#experience">Experience</a>
-<a href="#work">Work</a>
-<a href="#contact">Contact</a>
-<span class="toggle" onclick="toggleMode()">Theme</span>
-</div>
-</nav>
+    <!-- Work -->
+    <section id="work" class="bento-work-section section fade">
+      <div class="section-header">
+        <span class="hero-badge">Case Studies</span>
+        <h2>Proof of Work</h2>
+      </div>
 
-<section id="home" class="hero">
-<h1 class="gradient-text">Sundar Rajan</h1>
-<p class="highlight">Growth Marketing Specialist | SEO, Paid Ads & Revenue Growth</p>
-<p>I help businesses generate leads, increase traffic, and scale revenue using data-driven marketing strategies.
-Helping startups & businesses scale through performance marketing.</p>
+      <div class="bento-grid">
+        <div class="bento-item seo-main tactile-card">
+          <div class="bento-content">
+            <span class="tag">Technical SEO</span>
+            <h3>Organic Traffic Surge</h3>
+            <div class="bento-stat">+28% <span>3-Month Growth</span></div>
+            <p>
+              Executed a technical SEO overhaul and content cluster strategy,
+              moving high-intent keywords to the first page.
+            </p>
+            <div class="tool-pills">
+              <span>GA4</span>
+              <span>Search Console</span>
+            </div>
+          </div>
+          <div class="bento-image">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1000"
+              alt="SEO Growth Analytics"
+            />
+          </div>
+        </div>
 
-<div class="badges">
-<div class="badge">SEO</div>
-<div class="badge">Paid Ads</div>
-<div class="badge">Automation</div>
-<div class="badge">Analytics</div>
-</div>
+        <div class="bento-item ads-wide tactile-card">
+          <div class="bento-content">
+            <span class="tag">Paid Media</span>
+            <h3>ROAS Optimization</h3>
+            <p>
+              Improved Return on Ad Spend by <strong>30%</strong> through
+              campaign restructuring and precise audience targeting.
+            </p>
+            <div class="tool-pills">
+              <span>Google Ads</span>
+              <span>Meta Ads</span>
+            </div>
+          </div>
+        </div>
 
-<div class="stats">
-<div class="stat"><h3>+28%</h3><p>Traffic Growth</p></div>
-<div class="stat"><h3>+30%</h3><p>ROAS</p></div>
-<div class="stat"><h3>+22%</h3><p>Lead Growth</p></div>
-</div>
+        <div class="bento-item stat-small tactile-card highlight-accent">
+          <div class="big-number">50+</div>
+          <p>Successful <br />Projects</p>
+        </div>
 
-<a href="resume.pdf" class="btn">Download Resume</a>
-</section>
+        <div class="bento-item seo-wide tactile-card">
+          <div class="bento-content">
+            <span class="tag">SEO Analysis</span>
+            <h3>Keyword Dominance</h3>
+            <p>
+              Secured Top 3 rankings for high-volume commercial keywords via
+              on-page & technical SEO.
+            </p>
+          </div>
+        </div>
 
-<section id="about" class="section fade">
-<h2>About Me</h2>
-<div class="grid">
+        <div class="bento-item tools-small tactile-card">
+          <span class="tag">Stack</span>
+          <div class="tools-grid-mini">
+            <div class="tool-dot">GA4</div>
+            <div class="tool-dot">GTM</div>
+            <div class="tool-dot">Ahrefs</div>
+            <div class="tool-dot">Git</div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<div class="card">
-<h3>Who I Am</h3>
-<p>I am a Growth Marketing Specialist with 2+ years of experience focused on SEO, paid media, and performance marketing.</p>
-</div>
+    <!-- Contact -->
+    <section id="contact" class="contact-tactile section fade">
+      <div class="contact-card tactile-card">
+        <div class="contact-content">
+          <span class="hero-badge">Get in Touch</span>
+          <h2>Let’s Scale Your <span>Business.</span></h2>
+          <p>
+            Currently accepting new projects for Q2 2026. Whether you need an
+            SEO overhaul or a high-performance ad strategy, let's talk.
+          </p>
 
-<div class="card">
-<h3>What I Do</h3>
-<p>I build data-driven strategies to increase traffic, generate leads, and improve ROI using SEO, ads, and automation.</p>
-</div>
+          <div class="contact-actions">
+            <a
+              href="mailto:rameshsundarrajan251@gmail.com?subject=Service Inquiry: Growth Marketing"
+              class="btn-primary"
+            >
+              Start a Project
+            </a>
 
-<div class="card">
-<h3>My Expertise</h3>
-<p>Strong in technical SEO, analytics, campaign optimization, and funnel performance improvement.</p>
-</div>
+            <div class="social-links">
+              <a
+                href="https://linkedin.com/in/sundar-rajanr"
+                target="_blank"
+                class="social-btn"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                  />
+                </svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
 
-<div class="card">
-<h3>Freelance Work</h3>
-<p>Worked on schema markup, LLM optimization, blogging, and social media management for business growth.</p>
-</div>
+        <div class="contact-footer-info">
+          <div class="info-item">
+            <span>Email</span>
+            <p>rameshsundarrajan251@gmail.com</p>
+          </div>
+          <div class="info-item">
+            <span>Location</span>
+            <p>India • Remote</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-</div>
-</section>
+    <!-- Footer -->
+    <footer class="footer-tactile">
+      <div class="footer-container">
+        <div class="footer-column brand-col">
+          <div class="footer-logo">
+            <img src="logo.png" alt="Sundar Logo" />
+            <span>Sundar Rajan</span>
+          </div>
+          <p class="footer-bio">
+            Growth Marketing Specialist dedicated to scaling businesses through
+            technical SEO, performance media, and data-driven strategy.
+          </p>
+          <div class="footer-socials">
+            <a
+              href="https://linkedin.com/in/sundar-rajanr"
+              target="_blank"
+              aria-label="LinkedIn"
+              >LN</a
+            >
+            <a href="mailto:rameshsundarrajan251@gmail.com" aria-label="Email"
+              >EM</a
+            >
+          </div>
+        </div>
 
-<section id="skills" class="section fade">
-<h2>Skills & Expertise</h2>
+        <div class="footer-column">
+          <h4>Platform</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#work">Proof of Work</a></li>
+            <li><a href="#experience">Experience</a></li>
+          </ul>
+        </div>
 
-<div class="accordion">
+        <div class="footer-column">
+          <h4>Connect</h4>
+          <ul class="footer-contact">
+            <li>
+              <span>Email</span>
+              <a href="mailto:rameshsundarrajan251@gmail.com"
+                >rameshsundarrajan251@gmail.com</a
+              >
+            </li>
+            <li>
+              <span>Phone</span>
+              <a href="tel:+919360100661">+91 93601 00661</a>
+            </li>
+            <li>
+              <span>Location</span>
+              <p>India • Remote Available</p>
+            </li>
+          </ul>
+        </div>
+      </div>
 
-<div class="accordion-item">
-<button class="accordion-btn">📊 Marketing Skills</button>
-<div class="accordion-content">
-<p>SEO, Paid Ads (Google, Meta, LinkedIn), Content Marketing, Social Media Strategy, Email Marketing, Conversion Rate Optimization (CRO)</p>
-</div>
-</div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Sundar Rajan Ramesh. All rights reserved.</p>
+        <a href="#home" class="back-to-top">Back to top ↑</a>
+      </div>
+    </footer>
 
-<div class="accordion-item">
-<button class="accordion-btn">⚙️ Technical Skills</button>
-<div class="accordion-content">
-<p>Google Analytics (GA4), Google Tag Manager, Search Console, Power BI, Excel, SQL, Python (Basics), Schema Markup, Sitemap Optimization</p>
-</div>
-</div>
+    <script>
+      function toggleMode() {
+        document.body.classList.toggle("light");
+      }
+      function toggleMenu() {
+        document.getElementById("navbar").classList.toggle("active");
+      }
+      window.onscroll = function () {
+        let s = document.documentElement.scrollTop;
+        let h =
+          document.documentElement.scrollHeight -
+          document.documentElement.clientHeight;
+        document.getElementById("progressBar").style.width =
+          (s / h) * 100 + "%";
+      };
 
-<div class="accordion-item">
-<button class="accordion-btn">📈 Analytics Skills</button>
-<div class="accordion-content">
-<p>A/B Testing, UTM Tracking, Dashboard Creation, Funnel Analysis, ROI Tracking, Performance Optimization</p>
-</div>
-</div>
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) e.target.classList.add("show");
+        });
+      });
+      document.querySelectorAll(".fade").forEach((el) => observer.observe(el));
 
-<div class="accordion-item">
-<button class="accordion-btn">💼 Professional Skills</button>
-<div class="accordion-content">
-<p>Problem Solving, Strategic Thinking, Communication, Project Management, Attention to Detail, Team Collaboration</p>
-</div>
-</div>
-
-</div>
-
-</section>
-
-<section id="experience" class="section fade">
-<h2>Experience</h2>
-
-<div class="accordion">
-
-<div class="accordion-item">
-<button class="accordion-btn">💼 Freelance Digital Marketing</button>
-<div class="accordion-content">
-<p>Executed SEO strategies, improving organic visibility and traffic growth.</p>
-<p>Implemented schema markup and technical SEO improvements.</p>
-<p>Managed content strategy, blogs, and social media campaigns.</p>
-</div>
-</div>
-
-<div class="accordion-item">
-<button class="accordion-btn">📊 Marketing Analytics Work</button>
-<div class="accordion-content">
-<p>Analyzed campaign performance and optimized conversion funnels.</p>
-<p>Improved ROI through data-driven insights and testing.</p>
-</div>
-</div>
-
-</div>
-
-</section>
-
-<section id="work" class="section fade">
-<h2>Proof of Work</h2>
-<div class="grid">
-<div class="card"><img src="images/ga4-traffic.png"><p><b>Role:</b> SEO & Marketing Analyst<br>Increased organic traffic by 28% in 3 months through technical SEO & content optimization.<br><b>Tools:</b> GA4, Search Console</p></div>
-<div class="card"><img src="images/ads.png"><p><b>Role:</b> Performance Marketer<br>Improved ROAS by 30% by optimizing campaigns and targeting strategy.<br><b>Tools:</b> Google Ads</p></div>
-<div class="card"><img src="images/seo.png"><p><b>Role:</b> SEO Analyst<br>Improved keyword rankings and search impressions through on-page & technical SEO.<br><b>Tools:</b> SEO Tools</p></div>
-</div>
-</section>
-
-<section id="contact" class="section fade">
-<h2>Let’s Work Together</h2>
-<p>Interested in scaling your business? Let’s connect.</p>
-<p>📧 <a href="mailto:rameshsundarrajan251@gmail.com">Email Me</a></p>
-<p>📱 <a href="tel:+919360100661">Call Me</a></p>
-<p>🔗 <a href="https://linkedin.com/in/sundar-rajanr" target="_blank">LinkedIn</a></p>
-</section>
-
-<footer>
-<div style="max-width:1100px;margin:auto;text-align:left">
-<h3>Sundar Rajan</h3>
-<p style="color:#94a3b8;margin:10px 0">Growth Marketing Specialist focused on SEO, paid ads, and data-driven strategies to help businesses scale traffic, leads, and revenue.</p>
-
-<div style="display:flex;justify-content:space-between;flex-wrap:wrap;margin-top:20px">
-<div>
-<p><b>Email:</b> rameshsundarrajan251@gmail.com</p>
-<p><b>Phone:</b> +91 93601 00661</p>
-</div>
-
-<div>
-<p><a href="#home">Home</a></p>
-<p><a href="#about">About</a></p>
-<p><a href="#contact">Contact</a></p>
-</div>
-</div>
-
-<p style="text-align:center;margin-top:20px">© 2026 Sundar Rajan</p>
-</div>
-</footer>
-
-<script>
-function toggleMode(){document.body.classList.toggle('light')}
-function toggleMenu(){document.getElementById('navbar').classList.toggle('active')}
-window.onscroll=function(){let s=document.documentElement.scrollTop;let h=document.documentElement.scrollHeight-document.documentElement.clientHeight;document.getElementById("progressBar").style.width=(s/h)*100+"%"}
-
-const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')})});document.querySelectorAll('.fade').forEach(el=>observer.observe(el))
-
-
-// Accordion (only one open at a time)
-const accBtns=document.querySelectorAll('.accordion-btn');
-accBtns.forEach(btn=>{
-btn.addEventListener('click',()=>{
-const current=btn.parentElement;
-document.querySelectorAll('.accordion-item').forEach(item=>{
-if(item!==current){item.classList.remove('active');}
-});
-current.classList.toggle('active');
-});
-});
-
-</script>
-
-</body>
+      // Accordion (only one open at a time)
+      const accBtns = document.querySelectorAll(".accordion-btn");
+      accBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const current = btn.parentElement;
+          document.querySelectorAll(".accordion-item").forEach((item) => {
+            if (item !== current) {
+              item.classList.remove("active");
+            }
+          });
+          current.classList.toggle("active");
+        });
+      });
+    </script>
+  </body>
 </html>
