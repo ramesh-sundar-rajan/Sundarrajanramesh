@@ -1,0 +1,90 @@
+.about-tactile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 0 10%;
+}
+
+.about-container {
+  padding-top: 20rem;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 5rem;
+  max-width: 1200px;
+}
+
+/* Left Column Content */
+.about-main h2 {
+  font-size: 3.5rem;
+  line-height: 1.1;
+  margin-bottom: 2rem;
+}
+
+.about-main h2 span {
+  color: var(--text-muted);
+}
+
+.lead-text {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--text-main);
+  margin-bottom: 1.5rem;
+}
+
+.about-main p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.about-signature {
+  border-left: 3px solid var(--accent);
+  padding-left: 1.5rem;
+  margin-top: 3rem;
+}
+
+/* Right Column Sidebar */
+.about-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.mini-bento {
+  background: var(--surface);
+  padding: 1.5rem;
+  border-radius: 20px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.mini-bento h4 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+
+.mini-bento p {
+  font-size: 1rem;
+  color: var(--text-main);
+  margin: 0;
+}
+
+.highlight-accent {
+  background: var(--accent-soft);
+  border: 1px solid var(--accent);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 900px) {
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .about-main h2 {
+    font-size: 2.5rem;
+  }
+}
